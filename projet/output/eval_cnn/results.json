@@ -1,0 +1,207 @@
+{
+  "method": "cnn",
+  "norm_level": "full",
+  "augment": true,
+  "metrics": {
+    "n": 45,
+    "accuracy": 0.6888888888888889,
+    "f1_macro": 0.6805046805046805,
+    "precision_macro": 0.7000777000777001,
+    "recall_macro": 0.6888888888888888,
+    "detection_rate": 1.0,
+    "accuracy_on_detected": 0.6888888888888889,
+    "per_class": {
+      "A": {
+        "precision": 0.6153846153846154,
+        "recall": 0.5333333333333333,
+        "f1": 0.5714285714285714,
+        "support": 15
+      },
+      "F": {
+        "precision": 0.8181818181818182,
+        "recall": 0.6,
+        "f1": 0.6923076923076923,
+        "support": 15
+      },
+      "T": {
+        "precision": 0.6666666666666666,
+        "recall": 0.9333333333333333,
+        "f1": 0.7777777777777778,
+        "support": 15
+      }
+    },
+    "confusion_matrix": [
+      [
+        8,
+        2,
+        5,
+        0
+      ],
+      [
+        4,
+        9,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        14,
+        0
+      ]
+    ]
+  },
+  "accuracy_mean_over_persons": 0.688888888888889,
+  "accuracy_std_over_persons": 0.16629588385661961,
+  "folds": [
+    {
+      "test_person": "Quentin",
+      "val_person": "Remi",
+      "train_persons": [
+        "Theo"
+      ],
+      "n_test": 15,
+      "accuracy": 0.7333333333333333,
+      "f1_macro": 0.7248677248677248,
+      "detection_rate": 1.0,
+      "best_epoch": 12,
+      "train_time_s": 4.069123499997659
+    },
+    {
+      "test_person": "Remi",
+      "val_person": "Theo",
+      "train_persons": [
+        "Quentin"
+      ],
+      "n_test": 15,
+      "accuracy": 0.8666666666666667,
+      "f1_macro": 0.8560606060606061,
+      "detection_rate": 1.0,
+      "best_epoch": 15,
+      "train_time_s": 4.186046399991028
+    },
+    {
+      "test_person": "Theo",
+      "val_person": "Quentin",
+      "train_persons": [
+        "Remi"
+      ],
+      "n_test": 15,
+      "accuracy": 0.4666666666666667,
+      "f1_macro": 0.375,
+      "detection_rate": 1.0,
+      "best_epoch": 7,
+      "train_time_s": 4.147789000009652
+    }
+  ],
+  "best_epochs": [
+    12,
+    15,
+    7
+  ],
+  "total_train_time_s": 12.402958899998339,
+  "top_confusions": [
+    {
+      "vrai": "A",
+      "predit": "T",
+      "n": 5,
+      "taux": 0.3333333333333333
+    },
+    {
+      "vrai": "F",
+      "predit": "A",
+      "n": 4,
+      "taux": 0.26666666666666666
+    },
+    {
+      "vrai": "A",
+      "predit": "F",
+      "n": 2,
+      "taux": 0.13333333333333333
+    },
+    {
+      "vrai": "F",
+      "predit": "T",
+      "n": 2,
+      "taux": 0.13333333333333333
+    },
+    {
+      "vrai": "T",
+      "predit": "A",
+      "n": 1,
+      "taux": 0.06666666666666667
+    }
+  ],
+  "similar_letter_pairs": [
+    {
+      "lettres": [
+        "A",
+        "F"
+      ],
+      "n": 6
+    },
+    {
+      "lettres": [
+        "A",
+        "T"
+      ],
+      "n": 6
+    },
+    {
+      "lettres": [
+        "F",
+        "T"
+      ],
+      "n": 2
+    }
+  ],
+  "hyperparameters": {
+    "data_path": "donnees",
+    "output_path": "output",
+    "mode": "eval_cnn",
+    "layout": "person_class",
+    "mp_model": null,
+    "seed": 42,
+    "force_extract": false,
+    "norm_level": "full",
+    "no_augment": false,
+    "mlp_hidden": [
+      128,
+      64
+    ],
+    "mlp_dropout": 0.3,
+    "mlp_epochs": 200,
+    "mlp_patience": 30,
+    "mlp_lr": 0.001,
+    "mlp_wd": 0.0001,
+    "mlp_batch": 32,
+    "cnn_arch": "resnet18",
+    "crop": "hand",
+    "img_size": 128,
+    "cnn_epochs_head": 5,
+    "cnn_epochs_ft": 10,
+    "cnn_batch": 32,
+    "cnn_lr_head": 0.001,
+    "cnn_lr_ft": 0.0001,
+    "no_pretrained": false,
+    "method": "mlp",
+    "model_path": null,
+    "camera": 0,
+    "mirror": false,
+    "smooth": 5,
+    "person": null,
+    "gestures": null,
+    "n_images": 20,
+    "bench_images": 100,
+    "bench_device": "cpu",
+    "augment": true
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "python": "3.12.13",
+    "torch": "2.14.1+cpu",
+    "device": "cpu",
+    "cpu_count": 10
+  }
+}

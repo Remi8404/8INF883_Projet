@@ -1,0 +1,194 @@
+{
+  "method": "mlp",
+  "norm_level": "none",
+  "augment": true,
+  "metrics": {
+    "n": 45,
+    "accuracy": 0.6888888888888889,
+    "f1_macro": 0.7030993431855501,
+    "precision_macro": 0.72225813402284,
+    "recall_macro": 0.6888888888888888,
+    "detection_rate": 0.9777777777777777,
+    "accuracy_on_detected": 0.7045454545454546,
+    "per_class": {
+      "A": {
+        "precision": 0.5294117647058824,
+        "recall": 0.6,
+        "f1": 0.5625,
+        "support": 15
+      },
+      "F": {
+        "precision": 0.9230769230769231,
+        "recall": 0.8,
+        "f1": 0.8571428571428571,
+        "support": 15
+      },
+      "T": {
+        "precision": 0.7142857142857143,
+        "recall": 0.6666666666666666,
+        "f1": 0.6896551724137931,
+        "support": 15
+      }
+    },
+    "confusion_matrix": [
+      [
+        9,
+        1,
+        4,
+        1
+      ],
+      [
+        3,
+        12,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        10,
+        0
+      ]
+    ]
+  },
+  "accuracy_mean_over_persons": 0.6888888888888888,
+  "accuracy_std_over_persons": 0.1911627837120584,
+  "folds": [
+    {
+      "test_person": "Quentin",
+      "val_person": "Remi",
+      "train_persons": [
+        "Theo"
+      ],
+      "n_test": 15,
+      "accuracy": 0.4666666666666667,
+      "f1_macro": 0.37566137566137564,
+      "detection_rate": 1.0,
+      "best_epoch": 200,
+      "train_time_s": 0.49287240000558086
+    },
+    {
+      "test_person": "Remi",
+      "val_person": "Theo",
+      "train_persons": [
+        "Quentin"
+      ],
+      "n_test": 15,
+      "accuracy": 0.6666666666666666,
+      "f1_macro": 0.5594405594405595,
+      "detection_rate": 0.9333333333333333,
+      "best_epoch": 67,
+      "train_time_s": 0.30439489998389035
+    },
+    {
+      "test_person": "Theo",
+      "val_person": "Quentin",
+      "train_persons": [
+        "Remi"
+      ],
+      "n_test": 15,
+      "accuracy": 0.9333333333333333,
+      "f1_macro": 0.9326599326599326,
+      "detection_rate": 1.0,
+      "best_epoch": 70,
+      "train_time_s": 0.19841769998311065
+    }
+  ],
+  "best_epochs": [
+    200,
+    67,
+    70
+  ],
+  "total_train_time_s": 0.9956849999725819,
+  "top_confusions": [
+    {
+      "vrai": "T",
+      "predit": "A",
+      "n": 5,
+      "taux": 0.3333333333333333
+    },
+    {
+      "vrai": "A",
+      "predit": "T",
+      "n": 4,
+      "taux": 0.26666666666666666
+    },
+    {
+      "vrai": "F",
+      "predit": "A",
+      "n": 3,
+      "taux": 0.2
+    },
+    {
+      "vrai": "A",
+      "predit": "F",
+      "n": 1,
+      "taux": 0.06666666666666667
+    }
+  ],
+  "similar_letter_pairs": [
+    {
+      "lettres": [
+        "A",
+        "T"
+      ],
+      "n": 9
+    },
+    {
+      "lettres": [
+        "A",
+        "F"
+      ],
+      "n": 4
+    }
+  ],
+  "hyperparameters": {
+    "data_path": "donnees",
+    "output_path": "output",
+    "mode": "ablation",
+    "layout": "person_class",
+    "mp_model": null,
+    "seed": 42,
+    "force_extract": false,
+    "norm_level": "full",
+    "no_augment": false,
+    "mlp_hidden": [
+      128,
+      64
+    ],
+    "mlp_dropout": 0.3,
+    "mlp_epochs": 200,
+    "mlp_patience": 30,
+    "mlp_lr": 0.001,
+    "mlp_wd": 0.0001,
+    "mlp_batch": 32,
+    "cnn_arch": "resnet18",
+    "crop": "hand",
+    "img_size": 128,
+    "cnn_epochs_head": 5,
+    "cnn_epochs_ft": 10,
+    "cnn_batch": 32,
+    "cnn_lr_head": 0.001,
+    "cnn_lr_ft": 0.0001,
+    "no_pretrained": false,
+    "method": "mlp",
+    "model_path": null,
+    "camera": 0,
+    "mirror": false,
+    "smooth": 5,
+    "person": null,
+    "gestures": null,
+    "n_images": 20,
+    "bench_images": 100,
+    "bench_device": "cpu",
+    "augment": true
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "python": "3.12.13",
+    "torch": "2.14.1+cpu",
+    "device": "cpu",
+    "cpu_count": 10
+  }
+}

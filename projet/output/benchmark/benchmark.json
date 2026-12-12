@@ -1,0 +1,34 @@
+{
+  "device": "cpu",
+  "n_images": 45,
+  "detection_rate": 0.9777777777777777,
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "python": "3.12.13",
+    "torch": "2.14.1+cpu",
+    "device": "cpu",
+    "cpu_count": 10
+  },
+  "note": "détecteur en mode image (sans suivi)",
+  "mediapipe_ms": 31.571564445686008,
+  "mlp_ms": 0.22473863580010153,
+  "mlp_pipeline_ms": 31.79630308148611,
+  "mlp_pipeline_fps": 31.45019713258003,
+  "cnn": {
+    "resnet18": {
+      "cnn_seul_ms": 107.70090444517943,
+      "cnn_seul_fps": 9.284973094251102,
+      "cnn_apres_detection_ms": 42.35521333434412,
+      "pipeline_recadrage_main_ms": 73.92677778003014,
+      "pipeline_recadrage_main_fps": 13.526898236732432
+    },
+    "mobilenet_v3_small": {
+      "cnn_seul_ms": 97.88748000024094,
+      "cnn_seul_fps": 10.215811051602703,
+      "cnn_apres_detection_ms": 37.28548666824483,
+      "pipeline_recadrage_main_ms": 68.85705111393084,
+      "pipeline_recadrage_main_fps": 14.522840926565394
+    }
+  }
+}

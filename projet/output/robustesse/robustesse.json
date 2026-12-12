@@ -1,0 +1,119 @@
+[
+  {
+    "perturbation": "original",
+    "mlp_accuracy": 0.6888888888888889,
+    "mlp_f1_macro": 0.6785375118708452,
+    "mlp_detection_rate": 0.9777777777777777,
+    "cnn_accuracy": 0.6888888888888889,
+    "cnn_f1_macro": 0.6805046805046805,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "luminosite_0.3",
+    "mlp_accuracy": 0.5333333333333333,
+    "mlp_f1_macro": 0.5573959052219922,
+    "mlp_detection_rate": 0.7777777777777778,
+    "cnn_accuracy": 0.6222222222222222,
+    "cnn_f1_macro": 0.6210341901398811,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "luminosite_0.6",
+    "mlp_accuracy": 0.6888888888888889,
+    "mlp_f1_macro": 0.6771838505171838,
+    "mlp_detection_rate": 0.9777777777777777,
+    "cnn_accuracy": 0.7555555555555555,
+    "cnn_f1_macro": 0.753373015873016,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "luminosite_1.6",
+    "mlp_accuracy": 0.5111111111111111,
+    "mlp_f1_macro": 0.5290726817042607,
+    "mlp_detection_rate": 0.8222222222222222,
+    "cnn_accuracy": 0.6888888888888889,
+    "cnn_f1_macro": 0.6876750700280113,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "luminosite_2.2",
+    "mlp_accuracy": 0.28888888888888886,
+    "mlp_f1_macro": 0.38103386809269163,
+    "mlp_detection_rate": 0.4222222222222222,
+    "cnn_accuracy": 0.4666666666666667,
+    "cnn_f1_macro": 0.4501261564339781,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "faible_lumiere",
+    "mlp_accuracy": 0.044444444444444446,
+    "mlp_f1_macro": 0.0784313725490196,
+    "mlp_detection_rate": 0.08888888888888889,
+    "cnn_accuracy": 0.4444444444444444,
+    "cnn_f1_macro": 0.38689458689458683,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "contraste_0.4",
+    "mlp_accuracy": 0.5777777777777777,
+    "mlp_f1_macro": 0.5901762632197415,
+    "mlp_detection_rate": 0.8888888888888888,
+    "cnn_accuracy": 0.6888888888888889,
+    "cnn_f1_macro": 0.6864197530864198,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "bruit_gauss_25",
+    "mlp_accuracy": 0.0,
+    "mlp_f1_macro": 0.0,
+    "mlp_detection_rate": 0.044444444444444446,
+    "cnn_accuracy": 0.35555555555555557,
+    "cnn_f1_macro": 0.3114245698279312,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "flou_9",
+    "mlp_accuracy": 0.7111111111111111,
+    "mlp_f1_macro": 0.6975308641975309,
+    "mlp_detection_rate": 1.0,
+    "cnn_accuracy": 0.7333333333333333,
+    "cnn_f1_macro": 0.72995522995523,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "niveaux_de_gris",
+    "mlp_accuracy": 0.1111111111111111,
+    "mlp_f1_macro": 0.1544011544011544,
+    "mlp_detection_rate": 0.28888888888888886,
+    "cnn_accuracy": 0.5555555555555556,
+    "cnn_f1_macro": 0.5380952380952381,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "teinte_chaude",
+    "mlp_accuracy": 0.6888888888888889,
+    "mlp_f1_macro": 0.6881496881496881,
+    "mlp_detection_rate": 0.9777777777777777,
+    "cnn_accuracy": 0.6888888888888889,
+    "cnn_f1_macro": 0.6855555555555556,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "teinte_froide",
+    "mlp_accuracy": 0.5111111111111111,
+    "mlp_f1_macro": 0.5651767953558235,
+    "mlp_detection_rate": 0.7333333333333333,
+    "cnn_accuracy": 0.6444444444444445,
+    "cnn_f1_macro": 0.6471895920171782,
+    "cnn_detection_rate": 1.0
+  },
+  {
+    "perturbation": "rotation_teinte_90",
+    "mlp_accuracy": 0.13333333333333333,
+    "mlp_f1_macro": 0.21944444444444444,
+    "mlp_detection_rate": 0.2,
+    "cnn_accuracy": 0.4444444444444444,
+    "cnn_f1_macro": 0.39254901960784316,
+    "cnn_detection_rate": 1.0
+  }
+]
