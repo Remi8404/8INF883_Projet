@@ -325,3 +325,5 @@ Vitesse d'inférence (cpu) :
 11:58:03 | Points-clés rechargés depuis projet\output\cache\landmarks.npz
 11:58:03 | Entraînement final du MLP sur toutes les personnes (70 époques)
 11:58:04 | Modèle enregistré : projet\output\final_mlp.pt (1.0 s d'entraînement)
+11:58:12 | Démo (mlp) sur cpu. Touche Q pour quitter.
+12:04:34 | Latence moyenne : 20.9 ms (p95 : 43.6 ms)

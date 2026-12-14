@@ -1,0 +1,8 @@
+{
+  "method": "mlp",
+  "n_frames": 8806,
+  "latence_moyenne_ms": 20.876998773520004,
+  "latence_mediane_ms": 16.819500000565313,
+  "latence_p95_ms": 43.609175001620315,
+  "images_par_seconde_moyennes": 32.87792064141323
+}
