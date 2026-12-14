@@ -1,7 +1,7 @@
 {
   "device": "cpu",
-  "n_images": 45,
-  "detection_rate": 0.9777777777777777,
+  "n_images": 100,
+  "detection_rate": 0.96,
   "hardware": {
     "platform": "Windows-11-10.0.26300-SP0",
     "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
@@ -11,24 +11,24 @@
     "cpu_count": 10
   },
   "note": "détecteur en mode image (sans suivi)",
-  "mediapipe_ms": 31.571564445686008,
-  "mlp_ms": 0.22473863580010153,
-  "mlp_pipeline_ms": 31.79630308148611,
-  "mlp_pipeline_fps": 31.45019713258003,
+  "mediapipe_ms": 40.7459919975372,
+  "mlp_ms": 0.20389062471319144,
+  "mlp_pipeline_ms": 40.94988262225039,
+  "mlp_pipeline_fps": 24.42009441698969,
   "cnn": {
     "resnet18": {
-      "cnn_seul_ms": 107.70090444517943,
-      "cnn_seul_fps": 9.284973094251102,
-      "cnn_apres_detection_ms": 42.35521333434412,
-      "pipeline_recadrage_main_ms": 73.92677778003014,
-      "pipeline_recadrage_main_fps": 13.526898236732432
+      "cnn_seul_ms": 123.37866200105054,
+      "cnn_seul_fps": 8.105129232082977,
+      "cnn_apres_detection_ms": 46.65054199955193,
+      "pipeline_recadrage_main_ms": 87.39653399708914,
+      "pipeline_recadrage_main_fps": 11.442101354194508
     },
     "mobilenet_v3_small": {
-      "cnn_seul_ms": 97.88748000024094,
-      "cnn_seul_fps": 10.215811051602703,
-      "cnn_apres_detection_ms": 37.28548666824483,
-      "pipeline_recadrage_main_ms": 68.85705111393084,
-      "pipeline_recadrage_main_fps": 14.522840926565394
+      "cnn_seul_ms": 111.78372499969555,
+      "cnn_seul_fps": 8.945846097029989,
+      "cnn_apres_detection_ms": 41.24658500193618,
+      "pipeline_recadrage_main_ms": 81.99257699947339,
+      "pipeline_recadrage_main_fps": 12.19622600722042
     }
   }
 }

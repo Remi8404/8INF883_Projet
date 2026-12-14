@@ -3,142 +3,406 @@
   "norm_level": "translation_scale",
   "augment": true,
   "metrics": {
-    "n": 45,
-    "accuracy": 0.7777777777777778,
-    "f1_macro": 0.7587641117052882,
-    "precision_macro": 0.808131439710387,
-    "recall_macro": 0.7777777777777777,
-    "detection_rate": 0.9777777777777777,
-    "accuracy_on_detected": 0.7954545454545454,
+    "n": 250,
+    "accuracy": 0.768,
+    "f1_macro": 0.7786024377513739,
+    "precision_macro": 0.8004887218045112,
+    "recall_macro": 0.768,
+    "detection_rate": 0.972,
+    "accuracy_on_detected": 0.7901234567901234,
     "per_class": {
       "A": {
-        "precision": 0.8571428571428571,
-        "recall": 0.4,
-        "f1": 0.5454545454545454,
-        "support": 15
+        "precision": 0.7727272727272727,
+        "recall": 0.68,
+        "f1": 0.723404255319149,
+        "support": 25
+      },
+      "D": {
+        "precision": 0.75,
+        "recall": 0.72,
+        "f1": 0.7346938775510204,
+        "support": 25
       },
       "F": {
-        "precision": 0.7894736842105263,
+        "precision": 0.9090909090909091,
+        "recall": 0.8,
+        "f1": 0.851063829787234,
+        "support": 25
+      },
+      "G": {
+        "precision": 0.8181818181818182,
+        "recall": 0.72,
+        "f1": 0.7659574468085106,
+        "support": 25
+      },
+      "I": {
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.8823529411764706,
-        "support": 15
+        "f1": 1.0,
+        "support": 25
+      },
+      "L": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "support": 25
+      },
+      "S": {
+        "precision": 0.6285714285714286,
+        "recall": 0.88,
+        "f1": 0.7333333333333333,
+        "support": 25
       },
       "T": {
-        "precision": 0.7777777777777778,
-        "recall": 0.9333333333333333,
-        "f1": 0.8484848484848485,
-        "support": 15
+        "precision": 0.5263157894736842,
+        "recall": 0.4,
+        "f1": 0.45454545454545453,
+        "support": 25
+      },
+      "V": {
+        "precision": 1.0,
+        "recall": 0.96,
+        "f1": 0.9795918367346939,
+        "support": 25
+      },
+      "X": {
+        "precision": 0.6,
+        "recall": 0.72,
+        "f1": 0.6545454545454545,
+        "support": 25
       }
     },
     "confusion_matrix": [
       [
-        6,
+        17,
+        0,
+        0,
+        2,
+        0,
+        0,
         4,
-        4,
+        1,
+        0,
+        0,
         1
       ],
       [
         0,
-        15,
+        18,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22,
+        3,
+        0,
         0,
         0
       ],
       [
         1,
         0,
-        14,
-        0
+        0,
+        1,
+        0,
+        0,
+        9,
+        10,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5,
+        0,
+        18,
+        1
       ]
     ]
   },
-  "accuracy_mean_over_persons": 0.7777777777777777,
-  "accuracy_std_over_persons": 0.15713484026367724,
+  "accuracy_mean_over_persons": 0.768,
+  "accuracy_std_over_persons": 0.20262280227062304,
   "folds": [
+    {
+      "test_person": "Natan",
+      "val_person": "Quentin",
+      "train_persons": [
+        "Remi",
+        "Rodolphe",
+        "Theo"
+      ],
+      "n_test": 50,
+      "accuracy": 0.66,
+      "f1_macro": 0.6312590187590188,
+      "detection_rate": 0.94,
+      "best_epoch": 22,
+      "train_time_s": 0.5054633000108879
+    },
     {
       "test_person": "Quentin",
       "val_person": "Remi",
       "train_persons": [
+        "Natan",
+        "Rodolphe",
         "Theo"
       ],
-      "n_test": 15,
-      "accuracy": 0.6666666666666666,
-      "f1_macro": 0.6336996336996337,
-      "detection_rate": 1.0,
-      "best_epoch": 199,
-      "train_time_s": 0.41320510001969524
+      "n_test": 50,
+      "accuracy": 0.42,
+      "f1_macro": 0.36313131313131314,
+      "detection_rate": 0.96,
+      "best_epoch": 174,
+      "train_time_s": 1.5921281000191811
     },
     {
       "test_person": "Remi",
+      "val_person": "Rodolphe",
+      "train_persons": [
+        "Natan",
+        "Quentin",
+        "Theo"
+      ],
+      "n_test": 50,
+      "accuracy": 0.96,
+      "f1_macro": 0.9686868686868687,
+      "detection_rate": 0.98,
+      "best_epoch": 106,
+      "train_time_s": 1.2992517000238877
+    },
+    {
+      "test_person": "Rodolphe",
       "val_person": "Theo",
       "train_persons": [
-        "Quentin"
+        "Natan",
+        "Quentin",
+        "Remi"
       ],
-      "n_test": 15,
-      "accuracy": 0.6666666666666666,
-      "f1_macro": 0.5714285714285715,
-      "detection_rate": 0.9333333333333333,
-      "best_epoch": 37,
-      "train_time_s": 0.12696439999854192
+      "n_test": 50,
+      "accuracy": 0.88,
+      "f1_macro": 0.8555555555555555,
+      "detection_rate": 0.98,
+      "best_epoch": 102,
+      "train_time_s": 1.089069199981168
     },
     {
       "test_person": "Theo",
-      "val_person": "Quentin",
+      "val_person": "Natan",
       "train_persons": [
-        "Remi"
+        "Quentin",
+        "Remi",
+        "Rodolphe"
       ],
-      "n_test": 15,
-      "accuracy": 1.0,
-      "f1_macro": 1.0,
+      "n_test": 50,
+      "accuracy": 0.92,
+      "f1_macro": 0.9179292929292929,
       "detection_rate": 1.0,
-      "best_epoch": 38,
-      "train_time_s": 0.1304713000135962
+      "best_epoch": 101,
+      "train_time_s": 1.0333086999889929
     }
   ],
   "best_epochs": [
-    199,
-    37,
-    38
+    22,
+    174,
+    106,
+    102,
+    101
   ],
-  "total_train_time_s": 0.6706408000318334,
+  "total_train_time_s": 5.5192210000241175,
   "top_confusions": [
     {
-      "vrai": "A",
-      "predit": "F",
-      "n": 4,
-      "taux": 0.26666666666666666
-    },
-    {
-      "vrai": "A",
-      "predit": "T",
-      "n": 4,
-      "taux": 0.26666666666666666
-    },
-    {
       "vrai": "T",
+      "predit": "S",
+      "n": 9,
+      "taux": 0.36
+    },
+    {
+      "vrai": "L",
+      "predit": "X",
+      "n": 5,
+      "taux": 0.2
+    },
+    {
+      "vrai": "X",
+      "predit": "T",
+      "n": 5,
+      "taux": 0.2
+    },
+    {
+      "vrai": "A",
+      "predit": "S",
+      "n": 4,
+      "taux": 0.16
+    },
+    {
+      "vrai": "D",
+      "predit": "X",
+      "n": 4,
+      "taux": 0.16
+    },
+    {
+      "vrai": "F",
+      "predit": "D",
+      "n": 4,
+      "taux": 0.16
+    },
+    {
+      "vrai": "G",
       "predit": "A",
-      "n": 1,
-      "taux": 0.06666666666666667
+      "n": 3,
+      "taux": 0.12
+    },
+    {
+      "vrai": "S",
+      "predit": "T",
+      "n": 3,
+      "taux": 0.12
     }
   ],
   "similar_letter_pairs": [
     {
       "lettres": [
-        "A",
+        "S",
         "T"
+      ],
+      "n": 12
+    },
+    {
+      "lettres": [
+        "T",
+        "X"
+      ],
+      "n": 8
+    },
+    {
+      "lettres": [
+        "D",
+        "F"
+      ],
+      "n": 6
+    },
+    {
+      "lettres": [
+        "A",
+        "G"
+      ],
+      "n": 5
+    },
+    {
+      "lettres": [
+        "L",
+        "X"
       ],
       "n": 5
     },
     {
       "lettres": [
         "A",
-        "F"
+        "S"
       ],
       "n": 4
+    },
+    {
+      "lettres": [
+        "D",
+        "X"
+      ],
+      "n": 4
+    },
+    {
+      "lettres": [
+        "A",
+        "T"
+      ],
+      "n": 2
     }
   ],
   "hyperparameters": {
-    "data_path": "donnees",
-    "output_path": "output",
+    "data_path": "projet/donnees",
+    "output_path": "projet/output",
     "mode": "ablation",
     "layout": "person_class",
     "mp_model": null,

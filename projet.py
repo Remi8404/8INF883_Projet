@@ -1,4 +1,3 @@
-#!/usr/bin/env python
 """Reconnaissance de gestes de la main (LSQ) en temps réel - 8INF883.
 
 Exemple :

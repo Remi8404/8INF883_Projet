@@ -1,204 +1,327 @@
-19:00:08 | 45 images, 3 personnes, 3 classes : ['A', 'F', 'T']
-19:00:15 | Taux de détection de la main (MediaPipe) : 97.8 %
-19:00:15 |   personne Quentin         100.0 %
-19:00:15 |   personne Remi            93.3 %
-19:00:15 |   personne Theo            100.0 %
-19:00:15 |   classes les moins détectées : A (93 %), F (100 %), T (100 %)
-19:00:23 | 45 images, 3 personnes, 3 classes : ['A', 'F', 'T']
-19:00:23 | Points-clés rechargés depuis output\cache\landmarks.npz
-19:00:23 | [mlp] pli 1/3 : test=Quentin | val=Remi | train=['Theo']
-19:00:24 |    -> accuracy=0.467  F1 macro=0.368  détection=1.000  (entraînement 0.6 s)
-19:00:24 | [mlp] pli 2/3 : test=Remi | val=Theo | train=['Quentin']
-19:00:25 |    -> accuracy=0.667  F1 macro=0.559  détection=0.933  (entraînement 0.2 s)
-19:00:25 | [mlp] pli 3/3 : test=Theo | val=Quentin | train=['Remi']
-19:00:25 |    -> accuracy=0.933  F1 macro=0.933  détection=1.000  (entraînement 0.2 s)
-19:00:43 | [mlp] GLOBAL : accuracy=0.689 | F1 macro=0.679 | moyenne par personne=0.689 +- 0.191
-19:00:43 | [mlp] lettres qui se ressemblent : [{'lettres': ['A', 'T'], 'n': 7}, {'lettres': ['A', 'F'], 'n': 6}]
-19:00:52 | 45 images, 3 personnes, 3 classes : ['A', 'F', 'T']
-19:00:52 | Points-clés rechargés depuis output\cache\landmarks.npz
-19:00:56 | [cnn] pli 1/3 : test=Quentin | val=Remi | train=['Theo']
-19:00:56 |   CNN [head] époque 1 : perte=1.564 acc=0.333 | val perte=1.211 acc=0.267
-19:00:57 |   CNN [head] époque 2 : perte=1.231 acc=0.467 | val perte=1.146 acc=0.267
-19:00:57 |   CNN [head] époque 3 : perte=1.182 acc=0.267 | val perte=1.107 acc=0.267
-19:00:57 |   CNN [head] époque 4 : perte=0.982 acc=0.533 | val perte=1.068 acc=0.200
-19:00:57 |   CNN [head] époque 5 : perte=0.898 acc=0.600 | val perte=1.028 acc=0.267
-19:00:57 |   CNN [finetune] époque 6 : perte=1.056 acc=0.667 | val perte=0.988 acc=0.533
-19:00:58 |   CNN [finetune] époque 7 : perte=0.609 acc=0.800 | val perte=0.980 acc=0.533
-19:00:58 |   CNN [finetune] époque 8 : perte=0.388 acc=1.000 | val perte=0.933 acc=0.533
-19:00:58 |   CNN [finetune] époque 9 : perte=0.275 acc=1.000 | val perte=0.855 acc=0.533
-19:00:59 |   CNN [finetune] époque 10 : perte=0.176 acc=1.000 | val perte=0.806 acc=0.600
-19:00:59 |   CNN [finetune] époque 11 : perte=0.062 acc=1.000 | val perte=0.787 acc=0.600
-19:00:59 |   CNN [finetune] époque 12 : perte=0.051 acc=1.000 | val perte=0.782 acc=0.667
-19:00:59 |   CNN [finetune] époque 13 : perte=0.076 acc=1.000 | val perte=0.792 acc=0.667
-19:01:00 |   CNN [finetune] époque 14 : perte=0.025 acc=1.000 | val perte=0.826 acc=0.667
-19:01:00 |   CNN [finetune] époque 15 : perte=0.019 acc=1.000 | val perte=0.844 acc=0.667
-19:01:00 |    -> accuracy=0.733  F1 macro=0.725  détection=1.000  (entraînement 4.1 s)
-19:01:00 | [cnn] pli 2/3 : test=Remi | val=Theo | train=['Quentin']
-19:01:01 |   CNN [head] époque 1 : perte=1.209 acc=0.400 | val perte=0.953 acc=0.400
-19:01:01 |   CNN [head] époque 2 : perte=1.208 acc=0.400 | val perte=0.920 acc=0.400
-19:01:01 |   CNN [head] époque 3 : perte=0.829 acc=0.867 | val perte=0.893 acc=0.467
-19:01:01 |   CNN [head] époque 4 : perte=0.889 acc=0.600 | val perte=0.875 acc=0.400
-19:01:02 |   CNN [head] époque 5 : perte=0.996 acc=0.533 | val perte=0.868 acc=0.400
-19:01:02 |   CNN [finetune] époque 6 : perte=0.850 acc=0.533 | val perte=0.806 acc=0.533
-19:01:02 |   CNN [finetune] époque 7 : perte=0.604 acc=0.867 | val perte=0.773 acc=0.733
-19:01:03 |   CNN [finetune] époque 8 : perte=0.422 acc=0.933 | val perte=0.698 acc=0.800
-19:01:03 |   CNN [finetune] époque 9 : perte=0.197 acc=1.000 | val perte=0.641 acc=0.933
-19:01:03 |   CNN [finetune] époque 10 : perte=0.184 acc=1.000 | val perte=0.553 acc=0.933
-19:01:03 |   CNN [finetune] époque 11 : perte=0.066 acc=1.000 | val perte=0.484 acc=0.933
-19:01:04 |   CNN [finetune] époque 12 : perte=0.059 acc=1.000 | val perte=0.425 acc=0.933
-19:01:04 |   CNN [finetune] époque 13 : perte=0.039 acc=1.000 | val perte=0.396 acc=0.867
-19:01:04 |   CNN [finetune] époque 14 : perte=0.028 acc=1.000 | val perte=0.370 acc=0.867
-19:01:05 |   CNN [finetune] époque 15 : perte=0.015 acc=1.000 | val perte=0.347 acc=0.867
-19:01:05 |    -> accuracy=0.867  F1 macro=0.856  détection=1.000  (entraînement 4.2 s)
-19:01:05 | [cnn] pli 3/3 : test=Theo | val=Quentin | train=['Remi']
-19:01:05 |   CNN [head] époque 1 : perte=1.790 acc=0.267 | val perte=1.214 acc=0.267
-19:01:05 |   CNN [head] époque 2 : perte=1.402 acc=0.200 | val perte=1.271 acc=0.267
-19:01:06 |   CNN [head] époque 3 : perte=1.240 acc=0.200 | val perte=1.320 acc=0.267
-19:01:06 |   CNN [head] époque 4 : perte=1.217 acc=0.333 | val perte=1.312 acc=0.333
-19:01:06 |   CNN [head] époque 5 : perte=1.277 acc=0.333 | val perte=1.275 acc=0.400
-19:01:06 |   CNN [finetune] époque 6 : perte=1.187 acc=0.333 | val perte=1.089 acc=0.400
-19:01:07 |   CNN [finetune] époque 7 : perte=0.667 acc=0.733 | val perte=1.017 acc=0.533
-19:01:07 |   CNN [finetune] époque 8 : perte=0.491 acc=0.933 | val perte=1.046 acc=0.600
-19:01:07 |   CNN [finetune] époque 9 : perte=0.329 acc=1.000 | val perte=1.123 acc=0.467
-19:01:08 |   CNN [finetune] époque 10 : perte=0.253 acc=1.000 | val perte=1.208 acc=0.467
-19:01:08 |   CNN [finetune] époque 11 : perte=0.137 acc=1.000 | val perte=1.248 acc=0.467
-19:01:08 |   CNN [finetune] époque 12 : perte=0.109 acc=1.000 | val perte=1.270 acc=0.467
-19:01:09 |   CNN [finetune] époque 13 : perte=0.036 acc=1.000 | val perte=1.278 acc=0.467
-19:01:09 |   CNN [finetune] époque 14 : perte=0.029 acc=1.000 | val perte=1.286 acc=0.467
-19:01:09 |   CNN [finetune] époque 15 : perte=0.037 acc=1.000 | val perte=1.236 acc=0.467
-19:01:09 |    -> accuracy=0.467  F1 macro=0.375  détection=1.000  (entraînement 4.1 s)
-19:01:27 | [cnn] GLOBAL : accuracy=0.689 | F1 macro=0.681 | moyenne par personne=0.689 +- 0.166
-19:01:27 | [cnn] lettres qui se ressemblent : [{'lettres': ['A', 'F'], 'n': 6}, {'lettres': ['A', 'T'], 'n': 6}, {'lettres': ['F', 'T'], 'n': 2}]
-19:01:36 | 45 images, 3 personnes, 3 classes : ['A', 'F', 'T']
-19:01:36 | Points-clés rechargés depuis output\cache\landmarks.npz
-19:01:36 | === Ablation : normalisation=none ===
-19:01:36 | [mlp] pli 1/3 : test=Quentin | val=Remi | train=['Theo']
-19:01:36 |    -> accuracy=0.467  F1 macro=0.376  détection=1.000  (entraînement 0.5 s)
-19:01:36 | [mlp] pli 2/3 : test=Remi | val=Theo | train=['Quentin']
-19:01:37 |    -> accuracy=0.667  F1 macro=0.559  détection=0.933  (entraînement 0.3 s)
-19:01:37 | [mlp] pli 3/3 : test=Theo | val=Quentin | train=['Remi']
-19:01:37 |    -> accuracy=0.933  F1 macro=0.933  détection=1.000  (entraînement 0.2 s)
-19:01:37 | [mlp] GLOBAL : accuracy=0.689 | F1 macro=0.703 | moyenne par personne=0.689 +- 0.191
-19:01:37 | [mlp] lettres qui se ressemblent : [{'lettres': ['A', 'T'], 'n': 9}, {'lettres': ['A', 'F'], 'n': 4}]
-19:01:37 | === Ablation : normalisation=translation ===
-19:01:37 | [mlp] pli 1/3 : test=Quentin | val=Remi | train=['Theo']
-19:01:38 |    -> accuracy=0.533  F1 macro=0.523  détection=1.000  (entraînement 0.6 s)
-19:01:38 | [mlp] pli 2/3 : test=Remi | val=Theo | train=['Quentin']
-19:01:38 |    -> accuracy=0.467  F1 macro=0.436  détection=0.933  (entraînement 0.3 s)
-19:01:38 | [mlp] pli 3/3 : test=Theo | val=Quentin | train=['Remi']
-19:01:38 |    -> accuracy=1.000  F1 macro=1.000  détection=1.000  (entraînement 0.2 s)
-19:01:38 | [mlp] GLOBAL : accuracy=0.667 | F1 macro=0.668 | moyenne par personne=0.667 +- 0.237
-19:01:38 | [mlp] lettres qui se ressemblent : [{'lettres': ['A', 'T'], 'n': 11}, {'lettres': ['F', 'T'], 'n': 2}, {'lettres': ['A', 'F'], 'n': 1}]
-19:01:38 | === Ablation : normalisation=translation_scale ===
-19:01:38 | [mlp] pli 1/3 : test=Quentin | val=Remi | train=['Theo']
-19:01:39 |    -> accuracy=0.667  F1 macro=0.634  détection=1.000  (entraînement 0.4 s)
-19:01:39 | [mlp] pli 2/3 : test=Remi | val=Theo | train=['Quentin']
-19:01:39 |    -> accuracy=0.667  F1 macro=0.571  détection=0.933  (entraînement 0.1 s)
-19:01:39 | [mlp] pli 3/3 : test=Theo | val=Quentin | train=['Remi']
-19:01:39 |    -> accuracy=1.000  F1 macro=1.000  détection=1.000  (entraînement 0.1 s)
-19:01:39 | [mlp] GLOBAL : accuracy=0.778 | F1 macro=0.759 | moyenne par personne=0.778 +- 0.157
-19:01:39 | [mlp] lettres qui se ressemblent : [{'lettres': ['A', 'T'], 'n': 5}, {'lettres': ['A', 'F'], 'n': 4}]
-19:01:39 | === Ablation : normalisation=full ===
-19:01:39 | [mlp] pli 1/3 : test=Quentin | val=Remi | train=['Theo']
-19:01:39 |    -> accuracy=0.467  F1 macro=0.368  détection=1.000  (entraînement 0.4 s)
-19:01:39 | [mlp] pli 2/3 : test=Remi | val=Theo | train=['Quentin']
-19:01:39 |    -> accuracy=0.667  F1 macro=0.559  détection=0.933  (entraînement 0.1 s)
-19:01:39 | [mlp] pli 3/3 : test=Theo | val=Quentin | train=['Remi']
-19:01:40 |    -> accuracy=0.933  F1 macro=0.933  détection=1.000  (entraînement 0.1 s)
-19:01:40 | [mlp] GLOBAL : accuracy=0.689 | F1 macro=0.679 | moyenne par personne=0.689 +- 0.191
-19:01:40 | [mlp] lettres qui se ressemblent : [{'lettres': ['A', 'T'], 'n': 7}, {'lettres': ['A', 'F'], 'n': 6}]
-19:01:40 | === Ablation : full, sans augmentation ===
-19:01:40 | [mlp] pli 1/3 : test=Quentin | val=Remi | train=['Theo']
-19:01:40 |    -> accuracy=0.467  F1 macro=0.368  détection=1.000  (entraînement 0.4 s)
-19:01:40 | [mlp] pli 2/3 : test=Remi | val=Theo | train=['Quentin']
-19:01:40 |    -> accuracy=0.667  F1 macro=0.559  détection=0.933  (entraînement 0.1 s)
-19:01:40 | [mlp] pli 3/3 : test=Theo | val=Quentin | train=['Remi']
-19:01:40 |    -> accuracy=0.933  F1 macro=0.933  détection=1.000  (entraînement 0.1 s)
-19:01:40 | [mlp] GLOBAL : accuracy=0.689 | F1 macro=0.679 | moyenne par personne=0.689 +- 0.191
-19:01:40 | [mlp] lettres qui se ressemblent : [{'lettres': ['A', 'T'], 'n': 7}, {'lettres': ['A', 'F'], 'n': 6}]
-19:01:40 |   normalisation=none                  acc=0.689  F1=0.703
-19:01:40 |   normalisation=translation           acc=0.667  F1=0.668
-19:01:40 |   normalisation=translation_scale     acc=0.778  F1=0.759
-19:01:40 |   normalisation=full                  acc=0.689  F1=0.679
-19:01:40 |   full, sans augmentation             acc=0.689  F1=0.679
-19:01:49 | 45 images, 3 personnes, 3 classes : ['A', 'F', 'T']
-19:01:49 | Points-clés rechargés depuis output\cache\landmarks.npz
-19:01:53 | [robustesse] pli 1/3 : test=Quentin
-19:01:54 |   CNN [head] époque 1 : perte=1.564 acc=0.333 | val perte=1.211 acc=0.267
-19:01:54 |   CNN [head] époque 2 : perte=1.231 acc=0.467 | val perte=1.146 acc=0.267
-19:01:54 |   CNN [head] époque 3 : perte=1.182 acc=0.267 | val perte=1.107 acc=0.267
-19:01:54 |   CNN [head] époque 4 : perte=0.982 acc=0.533 | val perte=1.068 acc=0.200
-19:01:54 |   CNN [head] époque 5 : perte=0.898 acc=0.600 | val perte=1.028 acc=0.267
-19:01:55 |   CNN [finetune] époque 6 : perte=1.056 acc=0.667 | val perte=0.988 acc=0.533
-19:01:55 |   CNN [finetune] époque 7 : perte=0.609 acc=0.800 | val perte=0.980 acc=0.533
-19:01:55 |   CNN [finetune] époque 8 : perte=0.388 acc=1.000 | val perte=0.933 acc=0.533
-19:01:56 |   CNN [finetune] époque 9 : perte=0.275 acc=1.000 | val perte=0.855 acc=0.533
-19:01:56 |   CNN [finetune] époque 10 : perte=0.176 acc=1.000 | val perte=0.806 acc=0.600
-19:01:56 |   CNN [finetune] époque 11 : perte=0.062 acc=1.000 | val perte=0.787 acc=0.600
-19:01:57 |   CNN [finetune] époque 12 : perte=0.051 acc=1.000 | val perte=0.782 acc=0.667
-19:01:57 |   CNN [finetune] époque 13 : perte=0.076 acc=1.000 | val perte=0.792 acc=0.667
-19:01:57 |   CNN [finetune] époque 14 : perte=0.025 acc=1.000 | val perte=0.826 acc=0.667
-19:01:57 |   CNN [finetune] époque 15 : perte=0.019 acc=1.000 | val perte=0.844 acc=0.667
-19:02:50 | [robustesse] pli 2/3 : test=Remi
-19:02:51 |   CNN [head] époque 1 : perte=1.209 acc=0.400 | val perte=0.953 acc=0.400
-19:02:51 |   CNN [head] époque 2 : perte=1.208 acc=0.400 | val perte=0.920 acc=0.400
-19:02:51 |   CNN [head] époque 3 : perte=0.829 acc=0.867 | val perte=0.893 acc=0.467
-19:02:52 |   CNN [head] époque 4 : perte=0.889 acc=0.600 | val perte=0.875 acc=0.400
-19:02:52 |   CNN [head] époque 5 : perte=0.996 acc=0.533 | val perte=0.868 acc=0.400
-19:02:52 |   CNN [finetune] époque 6 : perte=0.850 acc=0.533 | val perte=0.806 acc=0.533
-19:02:52 |   CNN [finetune] époque 7 : perte=0.604 acc=0.867 | val perte=0.773 acc=0.733
-19:02:53 |   CNN [finetune] époque 8 : perte=0.422 acc=0.933 | val perte=0.698 acc=0.800
-19:02:53 |   CNN [finetune] époque 9 : perte=0.197 acc=1.000 | val perte=0.641 acc=0.933
-19:02:53 |   CNN [finetune] époque 10 : perte=0.184 acc=1.000 | val perte=0.553 acc=0.933
-19:02:54 |   CNN [finetune] époque 11 : perte=0.066 acc=1.000 | val perte=0.484 acc=0.933
-19:02:54 |   CNN [finetune] époque 12 : perte=0.059 acc=1.000 | val perte=0.425 acc=0.933
-19:02:54 |   CNN [finetune] époque 13 : perte=0.039 acc=1.000 | val perte=0.396 acc=0.867
-19:02:54 |   CNN [finetune] époque 14 : perte=0.028 acc=1.000 | val perte=0.370 acc=0.867
-19:02:55 |   CNN [finetune] époque 15 : perte=0.015 acc=1.000 | val perte=0.347 acc=0.867
-19:03:47 | [robustesse] pli 3/3 : test=Theo
-19:03:47 |   CNN [head] époque 1 : perte=1.790 acc=0.267 | val perte=1.214 acc=0.267
-19:03:47 |   CNN [head] époque 2 : perte=1.402 acc=0.200 | val perte=1.271 acc=0.267
-19:03:48 |   CNN [head] époque 3 : perte=1.240 acc=0.200 | val perte=1.320 acc=0.267
-19:03:48 |   CNN [head] époque 4 : perte=1.217 acc=0.333 | val perte=1.312 acc=0.333
-19:03:48 |   CNN [head] époque 5 : perte=1.277 acc=0.333 | val perte=1.275 acc=0.400
-19:03:48 |   CNN [finetune] époque 6 : perte=1.187 acc=0.333 | val perte=1.089 acc=0.400
-19:03:48 |   CNN [finetune] époque 7 : perte=0.667 acc=0.733 | val perte=1.017 acc=0.533
-19:03:49 |   CNN [finetune] époque 8 : perte=0.491 acc=0.933 | val perte=1.046 acc=0.600
-19:03:49 |   CNN [finetune] époque 9 : perte=0.329 acc=1.000 | val perte=1.123 acc=0.467
-19:03:49 |   CNN [finetune] époque 10 : perte=0.253 acc=1.000 | val perte=1.208 acc=0.467
-19:03:50 |   CNN [finetune] époque 11 : perte=0.137 acc=1.000 | val perte=1.248 acc=0.467
-19:03:50 |   CNN [finetune] époque 12 : perte=0.109 acc=1.000 | val perte=1.270 acc=0.467
-19:03:50 |   CNN [finetune] époque 13 : perte=0.036 acc=1.000 | val perte=1.278 acc=0.467
-19:03:50 |   CNN [finetune] époque 14 : perte=0.029 acc=1.000 | val perte=1.286 acc=0.467
-19:03:51 |   CNN [finetune] époque 15 : perte=0.037 acc=1.000 | val perte=1.236 acc=0.467
-19:04:32 |   original             MLP acc=0.689 (détection 0.98) | CNN acc=0.689
-19:04:32 |   luminosite_0.3       MLP acc=0.533 (détection 0.78) | CNN acc=0.622
-19:04:32 |   luminosite_0.6       MLP acc=0.689 (détection 0.98) | CNN acc=0.756
-19:04:32 |   luminosite_1.6       MLP acc=0.511 (détection 0.82) | CNN acc=0.689
-19:04:32 |   luminosite_2.2       MLP acc=0.289 (détection 0.42) | CNN acc=0.467
-19:04:32 |   faible_lumiere       MLP acc=0.044 (détection 0.09) | CNN acc=0.444
-19:04:32 |   contraste_0.4        MLP acc=0.578 (détection 0.89) | CNN acc=0.689
-19:04:32 |   bruit_gauss_25       MLP acc=0.000 (détection 0.04) | CNN acc=0.356
-19:04:32 |   flou_9               MLP acc=0.711 (détection 1.00) | CNN acc=0.733
-19:04:32 |   niveaux_de_gris      MLP acc=0.111 (détection 0.29) | CNN acc=0.556
-19:04:32 |   teinte_chaude        MLP acc=0.689 (détection 0.98) | CNN acc=0.689
-19:04:32 |   teinte_froide        MLP acc=0.511 (détection 0.73) | CNN acc=0.644
-19:04:32 |   rotation_teinte_90   MLP acc=0.133 (détection 0.20) | CNN acc=0.444
-19:05:02 | MediaPipe : 31.6 ms | MLP : 0.22 ms | pipeline MLP : 31.5 images/s
-19:05:02 | CNN resnet18           seul : 9.3 images/s | avec détection+recadrage : 13.5 images/s
-19:05:02 | CNN mobilenet_v3_small seul : 10.2 images/s | avec détection+recadrage : 14.5 images/s
-19:05:10 | 
+11:17:03 | 300 images, 6 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:17:03 | Téléchargement du modèle MediaPipe Hand Landmarker vers C:\Users\remia\Desktop\Cours\Vision Artif\dev\pr\assets\hand_landmarker.task
+11:18:30 | Taux de détection de la main (MediaPipe) : 81.3 %
+11:18:30 |   personne Natan           94.0 %
+11:18:30 |   personne Quentin         96.0 %
+11:18:30 |   personne Remi            98.0 %
+11:18:30 |   personne Rodolphe        98.0 %
+11:18:30 |   personne Rodolphe Gants  2.0 %
+11:18:30 |   personne Theo            100.0 %
+11:18:30 |   classes les moins détectées : G (77 %), A (80 %), D (80 %), V (80 %), X (80 %)
+11:18:39 | 300 images, 6 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:18:39 | Points-clés rechargés depuis projet\output\cache\landmarks.npz
+11:18:39 | [mlp] pli 1/6 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Rodolphe Gants', 'Theo']
+11:18:40 |    -> accuracy=0.800  F1 macro=0.801  détection=0.940  (entraînement 0.5 s)
+11:18:40 | [mlp] pli 2/6 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Rodolphe Gants', 'Theo']
+11:18:41 |    -> accuracy=0.460  F1 macro=0.412  détection=0.960  (entraînement 1.1 s)
+11:18:41 | [mlp] pli 3/6 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Rodolphe Gants', 'Theo']
+11:18:43 |    -> accuracy=0.960  F1 macro=0.969  détection=0.980  (entraînement 1.8 s)
+11:18:43 | [mlp] pli 4/6 : test=Rodolphe | val=Rodolphe Gants | train=['Natan', 'Quentin', 'Remi', 'Theo']
+11:18:47 |    -> accuracy=0.820  F1 macro=0.790  détection=0.980  (entraînement 3.2 s)
+11:18:47 | [mlp] pli 5/6 : test=Rodolphe Gants | val=Theo | train=['Natan', 'Quentin', 'Remi', 'Rodolphe']
+11:18:51 |    -> accuracy=0.020  F1 macro=0.033  détection=0.020  (entraînement 3.6 s)
+11:18:51 | [mlp] pli 6/6 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe', 'Rodolphe Gants']
+11:18:52 |    -> accuracy=0.940  F1 macro=0.934  détection=1.000  (entraînement 1.3 s)
+11:19:53 | [mlp] GLOBAL : accuracy=0.667 | F1 macro=0.738 | moyenne par personne=0.667 +- 0.332
+11:19:53 | [mlp] lettres qui se ressemblent : [{'lettres': ['S', 'T'], 'n': 11}, {'lettres': ['G', 'X'], 'n': 9}, {'lettres': ['G', 'L'], 'n': 8}, {'lettres': ['A', 'T'], 'n': 5}, {'lettres': ['G', 'T'], 'n': 4}]
+11:20:38 | 250 images, 5 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:20:38 | Le cache ne correspond plus au jeu de données : ré-extraction.
+11:21:41 | Taux de détection de la main (MediaPipe) : 97.2 %
+11:21:41 |   personne Natan           94.0 %
+11:21:41 |   personne Quentin         96.0 %
+11:21:41 |   personne Remi            98.0 %
+11:21:41 |   personne Rodolphe        98.0 %
+11:21:41 |   personne Theo            100.0 %
+11:21:41 |   classes les moins détectées : G (92 %), A (96 %), D (96 %), T (96 %), V (96 %)
+11:21:49 | 250 images, 5 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:21:49 | Points-clés rechargés depuis projet\output\cache\landmarks.npz
+11:21:49 | [mlp] pli 1/5 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Theo']
+11:21:50 |    -> accuracy=0.720  F1 macro=0.712  détection=0.940  (entraînement 0.4 s)
+11:21:50 | [mlp] pli 2/5 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Theo']
+11:21:51 |    -> accuracy=0.460  F1 macro=0.398  détection=0.960  (entraînement 1.0 s)
+11:21:51 | [mlp] pli 3/5 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Theo']
+11:21:53 |    -> accuracy=0.940  F1 macro=0.948  détection=0.980  (entraînement 1.3 s)
+11:21:53 | [mlp] pli 4/5 : test=Rodolphe | val=Theo | train=['Natan', 'Quentin', 'Remi']
+11:21:54 |    -> accuracy=0.840  F1 macro=0.814  détection=0.980  (entraînement 1.1 s)
+11:21:54 | [mlp] pli 5/5 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe']
+11:21:55 |    -> accuracy=0.940  F1 macro=0.934  détection=1.000  (entraînement 0.7 s)
+11:22:50 | [mlp] GLOBAL : accuracy=0.780 | F1 macro=0.797 | moyenne par personne=0.780 +- 0.179
+11:22:50 | [mlp] lettres qui se ressemblent : [{'lettres': ['S', 'T'], 'n': 18}, {'lettres': ['G', 'X'], 'n': 9}, {'lettres': ['G', 'L'], 'n': 7}, {'lettres': ['A', 'T'], 'n': 5}, {'lettres': ['G', 'T'], 'n': 4}]
+11:23:06 | 250 images, 5 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:23:06 | Points-clés rechargés depuis projet\output\cache\landmarks.npz
+11:23:54 | [cnn] pli 1/5 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Theo']
+11:23:56 |   CNN [head] époque 1 : perte=2.596 acc=0.047 | val perte=2.427 acc=0.140
+11:23:57 |   CNN [head] époque 2 : perte=2.360 acc=0.167 | val perte=2.314 acc=0.160
+11:23:59 |   CNN [head] époque 3 : perte=2.095 acc=0.253 | val perte=2.241 acc=0.120
+11:24:00 |   CNN [head] époque 4 : perte=1.898 acc=0.387 | val perte=2.062 acc=0.240
+11:24:02 |   CNN [head] époque 5 : perte=1.766 acc=0.460 | val perte=1.919 acc=0.300
+11:24:04 |   CNN [finetune] époque 6 : perte=1.860 acc=0.367 | val perte=2.026 acc=0.300
+11:24:06 |   CNN [finetune] époque 7 : perte=1.152 acc=0.740 | val perte=2.067 acc=0.300
+11:24:08 |   CNN [finetune] époque 8 : perte=0.743 acc=0.827 | val perte=1.580 acc=0.520
+11:24:10 |   CNN [finetune] époque 9 : perte=0.489 acc=0.933 | val perte=1.369 acc=0.560
+11:24:12 |   CNN [finetune] époque 10 : perte=0.308 acc=0.973 | val perte=1.379 acc=0.520
+11:24:14 |   CNN [finetune] époque 11 : perte=0.225 acc=0.967 | val perte=1.398 acc=0.520
+11:24:16 |   CNN [finetune] époque 12 : perte=0.166 acc=0.980 | val perte=1.405 acc=0.540
+11:24:18 |   CNN [finetune] époque 13 : perte=0.135 acc=0.973 | val perte=1.365 acc=0.600
+11:24:20 |   CNN [finetune] époque 14 : perte=0.073 acc=1.000 | val perte=1.325 acc=0.620
+11:24:22 |   CNN [finetune] époque 15 : perte=0.082 acc=0.993 | val perte=1.307 acc=0.620
+11:24:22 |    -> accuracy=0.600  F1 macro=0.542  détection=1.000  (entraînement 27.5 s)
+11:24:22 | [cnn] pli 2/5 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Theo']
+11:24:24 |   CNN [head] époque 1 : perte=2.850 acc=0.060 | val perte=2.752 acc=0.120
+11:24:26 |   CNN [head] époque 2 : perte=2.413 acc=0.173 | val perte=2.565 acc=0.080
+11:24:27 |   CNN [head] époque 3 : perte=2.349 acc=0.187 | val perte=2.487 acc=0.040
+11:24:29 |   CNN [head] époque 4 : perte=2.050 acc=0.307 | val perte=2.418 acc=0.100
+11:24:30 |   CNN [head] époque 5 : perte=1.948 acc=0.287 | val perte=2.268 acc=0.160
+11:24:33 |   CNN [finetune] époque 6 : perte=1.938 acc=0.327 | val perte=2.219 acc=0.280
+11:24:35 |   CNN [finetune] époque 7 : perte=1.271 acc=0.653 | val perte=1.885 acc=0.440
+11:24:37 |   CNN [finetune] époque 8 : perte=0.865 acc=0.833 | val perte=1.706 acc=0.480
+11:24:40 |   CNN [finetune] époque 9 : perte=0.587 acc=0.933 | val perte=1.457 acc=0.440
+11:24:42 |   CNN [finetune] époque 10 : perte=0.376 acc=0.947 | val perte=1.469 acc=0.440
+11:24:44 |   CNN [finetune] époque 11 : perte=0.247 acc=0.967 | val perte=1.412 acc=0.460
+11:24:46 |   CNN [finetune] époque 12 : perte=0.209 acc=0.960 | val perte=1.337 acc=0.500
+11:24:48 |   CNN [finetune] époque 13 : perte=0.115 acc=1.000 | val perte=1.286 acc=0.500
+11:24:50 |   CNN [finetune] époque 14 : perte=0.110 acc=0.993 | val perte=1.245 acc=0.500
+11:24:52 |   CNN [finetune] époque 15 : perte=0.075 acc=1.000 | val perte=1.234 acc=0.540
+11:24:53 |    -> accuracy=0.520  F1 macro=0.476  détection=1.000  (entraînement 30.0 s)
+11:24:53 | [cnn] pli 3/5 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Theo']
+11:24:55 |   CNN [head] époque 1 : perte=2.686 acc=0.087 | val perte=2.412 acc=0.120
+11:24:56 |   CNN [head] époque 2 : perte=2.457 acc=0.100 | val perte=2.320 acc=0.200
+11:24:58 |   CNN [head] époque 3 : perte=2.142 acc=0.253 | val perte=2.183 acc=0.180
+11:24:59 |   CNN [head] époque 4 : perte=1.961 acc=0.287 | val perte=2.129 acc=0.180
+11:25:01 |   CNN [head] époque 5 : perte=1.798 acc=0.427 | val perte=2.088 acc=0.220
+11:25:03 |   CNN [finetune] époque 6 : perte=1.996 acc=0.313 | val perte=1.743 acc=0.380
+11:25:05 |   CNN [finetune] époque 7 : perte=1.277 acc=0.693 | val perte=1.464 acc=0.580
+11:25:07 |   CNN [finetune] époque 8 : perte=0.854 acc=0.780 | val perte=1.180 acc=0.680
+11:25:09 |   CNN [finetune] époque 9 : perte=0.533 acc=0.907 | val perte=0.967 acc=0.740
+11:25:11 |   CNN [finetune] époque 10 : perte=0.343 acc=0.953 | val perte=0.913 acc=0.760
+11:25:13 |   CNN [finetune] époque 11 : perte=0.276 acc=0.960 | val perte=0.890 acc=0.740
+11:25:15 |   CNN [finetune] époque 12 : perte=0.224 acc=0.967 | val perte=0.841 acc=0.780
+11:25:17 |   CNN [finetune] époque 13 : perte=0.151 acc=0.987 | val perte=0.822 acc=0.780
+11:25:20 |   CNN [finetune] époque 14 : perte=0.094 acc=1.000 | val perte=0.770 acc=0.760
+11:25:22 |   CNN [finetune] époque 15 : perte=0.083 acc=0.993 | val perte=0.698 acc=0.800
+11:25:22 |    -> accuracy=0.680  F1 macro=0.666  détection=1.000  (entraînement 28.5 s)
+11:25:22 | [cnn] pli 4/5 : test=Rodolphe | val=Theo | train=['Natan', 'Quentin', 'Remi']
+11:25:24 |   CNN [head] époque 1 : perte=2.532 acc=0.093 | val perte=2.358 acc=0.120
+11:25:26 |   CNN [head] époque 2 : perte=2.332 acc=0.153 | val perte=2.197 acc=0.180
+11:25:27 |   CNN [head] époque 3 : perte=2.112 acc=0.207 | val perte=2.119 acc=0.180
+11:25:29 |   CNN [head] époque 4 : perte=1.915 acc=0.367 | val perte=2.094 acc=0.260
+11:25:30 |   CNN [head] époque 5 : perte=1.769 acc=0.407 | val perte=1.976 acc=0.280
+11:25:32 |   CNN [finetune] époque 6 : perte=1.767 acc=0.433 | val perte=1.829 acc=0.320
+11:25:34 |   CNN [finetune] époque 7 : perte=1.109 acc=0.740 | val perte=1.586 acc=0.400
+11:25:36 |   CNN [finetune] époque 8 : perte=0.726 acc=0.873 | val perte=1.448 acc=0.500
+11:25:38 |   CNN [finetune] époque 9 : perte=0.510 acc=0.927 | val perte=1.260 acc=0.580
+11:25:41 |   CNN [finetune] époque 10 : perte=0.350 acc=0.947 | val perte=1.184 acc=0.620
+11:25:43 |   CNN [finetune] époque 11 : perte=0.218 acc=0.980 | val perte=1.141 acc=0.580
+11:25:45 |   CNN [finetune] époque 12 : perte=0.147 acc=1.000 | val perte=1.107 acc=0.620
+11:25:47 |   CNN [finetune] époque 13 : perte=0.119 acc=0.993 | val perte=1.086 acc=0.660
+11:25:49 |   CNN [finetune] époque 14 : perte=0.069 acc=1.000 | val perte=1.051 acc=0.640
+11:25:51 |   CNN [finetune] époque 15 : perte=0.068 acc=1.000 | val perte=1.035 acc=0.660
+11:25:51 |    -> accuracy=0.700  F1 macro=0.692  détection=1.000  (entraînement 28.6 s)
+11:25:51 | [cnn] pli 5/5 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe']
+11:25:53 |   CNN [head] époque 1 : perte=2.716 acc=0.140 | val perte=2.649 acc=0.060
+11:25:55 |   CNN [head] époque 2 : perte=2.354 acc=0.140 | val perte=2.443 acc=0.060
+11:25:56 |   CNN [head] époque 3 : perte=2.107 acc=0.200 | val perte=2.393 acc=0.140
+11:25:58 |   CNN [head] époque 4 : perte=1.834 acc=0.413 | val perte=2.401 acc=0.140
+11:26:00 |   CNN [head] époque 5 : perte=1.662 acc=0.520 | val perte=2.356 acc=0.160
+11:26:02 |   CNN [finetune] époque 6 : perte=1.875 acc=0.340 | val perte=2.082 acc=0.340
+11:26:04 |   CNN [finetune] époque 7 : perte=1.123 acc=0.727 | val perte=1.835 acc=0.420
+11:26:06 |   CNN [finetune] époque 8 : perte=0.672 acc=0.907 | val perte=1.596 acc=0.420
+11:26:08 |   CNN [finetune] époque 9 : perte=0.454 acc=0.900 | val perte=1.421 acc=0.440
+11:26:10 |   CNN [finetune] époque 10 : perte=0.266 acc=0.987 | val perte=1.335 acc=0.520
+11:26:12 |   CNN [finetune] époque 11 : perte=0.217 acc=0.967 | val perte=1.227 acc=0.560
+11:26:14 |   CNN [finetune] époque 12 : perte=0.112 acc=0.993 | val perte=1.133 acc=0.580
+11:26:16 |   CNN [finetune] époque 13 : perte=0.098 acc=0.993 | val perte=1.097 acc=0.600
+11:26:18 |   CNN [finetune] époque 14 : perte=0.076 acc=0.993 | val perte=1.078 acc=0.600
+11:26:20 |   CNN [finetune] époque 15 : perte=0.039 acc=1.000 | val perte=1.113 acc=0.580
+11:26:20 |    -> accuracy=0.620  F1 macro=0.624  détection=1.000  (entraînement 28.6 s)
+11:27:00 | [cnn] GLOBAL : accuracy=0.624 | F1 macro=0.614 | moyenne par personne=0.624 +- 0.064
+11:27:00 | [cnn] lettres qui se ressemblent : [{'lettres': ['A', 'T'], 'n': 8}, {'lettres': ['A', 'G'], 'n': 7}, {'lettres': ['F', 'I'], 'n': 7}, {'lettres': ['D', 'F'], 'n': 6}, {'lettres': ['D', 'G'], 'n': 6}]
+11:27:09 | 250 images, 5 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:27:09 | Points-clés rechargés depuis projet\output\cache\landmarks.npz
+11:27:09 | === Ablation : normalisation=none ===
+11:27:09 | [mlp] pli 1/5 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Theo']
+11:27:10 |    -> accuracy=0.660  F1 macro=0.639  détection=0.940  (entraînement 0.5 s)
+11:27:10 | [mlp] pli 2/5 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Theo']
+11:27:11 |    -> accuracy=0.480  F1 macro=0.413  détection=0.960  (entraînement 1.4 s)
+11:27:11 | [mlp] pli 3/5 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Theo']
+11:27:12 |    -> accuracy=0.960  F1 macro=0.969  détection=0.980  (entraînement 1.0 s)
+11:27:12 | [mlp] pli 4/5 : test=Rodolphe | val=Theo | train=['Natan', 'Quentin', 'Remi']
+11:27:13 |    -> accuracy=0.920  F1 macro=0.923  détection=0.980  (entraînement 0.8 s)
+11:27:13 | [mlp] pli 5/5 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe']
+11:27:14 |    -> accuracy=0.920  F1 macro=0.919  détection=1.000  (entraînement 1.0 s)
+11:27:14 | [mlp] GLOBAL : accuracy=0.788 | F1 macro=0.800 | moyenne par personne=0.788 +- 0.187
+11:27:14 | [mlp] lettres qui se ressemblent : [{'lettres': ['S', 'T'], 'n': 7}, {'lettres': ['A', 'S'], 'n': 5}, {'lettres': ['L', 'X'], 'n': 5}, {'lettres': ['T', 'X'], 'n': 5}, {'lettres': ['A', 'G'], 'n': 4}]
+11:27:14 | === Ablation : normalisation=translation ===
+11:27:14 | [mlp] pli 1/5 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Theo']
+11:27:14 |    -> accuracy=0.700  F1 macro=0.666  détection=0.940  (entraînement 0.5 s)
+11:27:14 | [mlp] pli 2/5 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Theo']
+11:27:15 |    -> accuracy=0.480  F1 macro=0.435  détection=0.960  (entraînement 1.0 s)
+11:27:15 | [mlp] pli 3/5 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Theo']
+11:27:16 |    -> accuracy=0.960  F1 macro=0.969  détection=0.980  (entraînement 1.1 s)
+11:27:16 | [mlp] pli 4/5 : test=Rodolphe | val=Theo | train=['Natan', 'Quentin', 'Remi']
+11:27:17 |    -> accuracy=0.880  F1 macro=0.856  détection=0.980  (entraînement 1.0 s)
+11:27:17 | [mlp] pli 5/5 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe']
+11:27:18 |    -> accuracy=0.920  F1 macro=0.919  détection=1.000  (entraînement 1.0 s)
+11:27:18 | [mlp] GLOBAL : accuracy=0.788 | F1 macro=0.799 | moyenne par personne=0.788 +- 0.178
+11:27:18 | [mlp] lettres qui se ressemblent : [{'lettres': ['S', 'T'], 'n': 7}, {'lettres': ['A', 'T'], 'n': 6}, {'lettres': ['L', 'X'], 'n': 5}, {'lettres': ['T', 'X'], 'n': 5}, {'lettres': ['D', 'F'], 'n': 4}]
+11:27:18 | === Ablation : normalisation=translation_scale ===
+11:27:18 | [mlp] pli 1/5 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Theo']
+11:27:19 |    -> accuracy=0.660  F1 macro=0.631  détection=0.940  (entraînement 0.5 s)
+11:27:19 | [mlp] pli 2/5 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Theo']
+11:27:21 |    -> accuracy=0.420  F1 macro=0.363  détection=0.960  (entraînement 1.6 s)
+11:27:21 | [mlp] pli 3/5 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Theo']
+11:27:22 |    -> accuracy=0.960  F1 macro=0.969  détection=0.980  (entraînement 1.3 s)
+11:27:22 | [mlp] pli 4/5 : test=Rodolphe | val=Theo | train=['Natan', 'Quentin', 'Remi']
+11:27:23 |    -> accuracy=0.880  F1 macro=0.856  détection=0.980  (entraînement 1.1 s)
+11:27:23 | [mlp] pli 5/5 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe']
+11:27:24 |    -> accuracy=0.920  F1 macro=0.918  détection=1.000  (entraînement 1.0 s)
+11:27:24 | [mlp] GLOBAL : accuracy=0.768 | F1 macro=0.779 | moyenne par personne=0.768 +- 0.203
+11:27:24 | [mlp] lettres qui se ressemblent : [{'lettres': ['S', 'T'], 'n': 12}, {'lettres': ['T', 'X'], 'n': 8}, {'lettres': ['D', 'F'], 'n': 6}, {'lettres': ['A', 'G'], 'n': 5}, {'lettres': ['L', 'X'], 'n': 5}]
+11:27:24 | === Ablation : normalisation=full ===
+11:27:24 | [mlp] pli 1/5 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Theo']
+11:27:24 |    -> accuracy=0.720  F1 macro=0.712  détection=0.940  (entraînement 0.3 s)
+11:27:24 | [mlp] pli 2/5 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Theo']
+11:27:25 |    -> accuracy=0.460  F1 macro=0.398  détection=0.960  (entraînement 1.1 s)
+11:27:25 | [mlp] pli 3/5 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Theo']
+11:27:27 |    -> accuracy=0.940  F1 macro=0.948  détection=0.980  (entraînement 1.2 s)
+11:27:27 | [mlp] pli 4/5 : test=Rodolphe | val=Theo | train=['Natan', 'Quentin', 'Remi']
+11:27:27 |    -> accuracy=0.840  F1 macro=0.814  détection=0.980  (entraînement 0.8 s)
+11:27:27 | [mlp] pli 5/5 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe']
+11:27:28 |    -> accuracy=0.940  F1 macro=0.934  détection=1.000  (entraînement 0.8 s)
+11:27:28 | [mlp] GLOBAL : accuracy=0.780 | F1 macro=0.797 | moyenne par personne=0.780 +- 0.179
+11:27:28 | [mlp] lettres qui se ressemblent : [{'lettres': ['S', 'T'], 'n': 18}, {'lettres': ['G', 'X'], 'n': 9}, {'lettres': ['G', 'L'], 'n': 7}, {'lettres': ['A', 'T'], 'n': 5}, {'lettres': ['G', 'T'], 'n': 4}]
+11:27:28 | === Ablation : full, sans augmentation ===
+11:27:28 | [mlp] pli 1/5 : test=Natan | val=Quentin | train=['Remi', 'Rodolphe', 'Theo']
+11:27:29 |    -> accuracy=0.780  F1 macro=0.787  détection=0.940  (entraînement 0.2 s)
+11:27:29 | [mlp] pli 2/5 : test=Quentin | val=Remi | train=['Natan', 'Rodolphe', 'Theo']
+11:27:30 |    -> accuracy=0.520  F1 macro=0.452  détection=0.960  (entraînement 0.9 s)
+11:27:30 | [mlp] pli 3/5 : test=Remi | val=Rodolphe | train=['Natan', 'Quentin', 'Theo']
+11:27:30 |    -> accuracy=0.920  F1 macro=0.929  détection=0.980  (entraînement 0.6 s)
+11:27:30 | [mlp] pli 4/5 : test=Rodolphe | val=Theo | train=['Natan', 'Quentin', 'Remi']
+11:27:31 |    -> accuracy=0.820  F1 macro=0.790  détection=0.980  (entraînement 0.6 s)
+11:27:31 | [mlp] pli 5/5 : test=Theo | val=Natan | train=['Quentin', 'Remi', 'Rodolphe']
+11:27:31 |    -> accuracy=0.940  F1 macro=0.934  détection=1.000  (entraînement 0.6 s)
+11:27:31 | [mlp] GLOBAL : accuracy=0.796 | F1 macro=0.810 | moyenne par personne=0.796 +- 0.150
+11:27:31 | [mlp] lettres qui se ressemblent : [{'lettres': ['S', 'T'], 'n': 14}, {'lettres': ['G', 'L'], 'n': 8}, {'lettres': ['G', 'X'], 'n': 8}, {'lettres': ['A', 'T'], 'n': 4}, {'lettres': ['G', 'T'], 'n': 4}]
+11:27:32 |   normalisation=none                  acc=0.788  F1=0.800
+11:27:32 |   normalisation=translation           acc=0.788  F1=0.799
+11:27:32 |   normalisation=translation_scale     acc=0.768  F1=0.779
+11:27:32 |   normalisation=full                  acc=0.780  F1=0.797
+11:27:32 |   full, sans augmentation             acc=0.796  F1=0.810
+11:27:41 | 250 images, 5 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:27:41 | Points-clés rechargés depuis projet\output\cache\landmarks.npz
+11:28:39 | [robustesse] pli 1/5 : test=Natan
+11:28:42 |   CNN [head] époque 1 : perte=2.596 acc=0.047 | val perte=2.427 acc=0.140
+11:28:43 |   CNN [head] époque 2 : perte=2.360 acc=0.167 | val perte=2.314 acc=0.160
+11:28:45 |   CNN [head] époque 3 : perte=2.095 acc=0.253 | val perte=2.241 acc=0.120
+11:28:46 |   CNN [head] époque 4 : perte=1.898 acc=0.387 | val perte=2.062 acc=0.240
+11:28:48 |   CNN [head] époque 5 : perte=1.766 acc=0.460 | val perte=1.919 acc=0.300
+11:28:50 |   CNN [finetune] époque 6 : perte=1.860 acc=0.367 | val perte=2.026 acc=0.300
+11:28:52 |   CNN [finetune] époque 7 : perte=1.152 acc=0.740 | val perte=2.067 acc=0.300
+11:28:54 |   CNN [finetune] époque 8 : perte=0.743 acc=0.827 | val perte=1.580 acc=0.520
+11:28:56 |   CNN [finetune] époque 9 : perte=0.489 acc=0.933 | val perte=1.369 acc=0.560
+11:28:58 |   CNN [finetune] époque 10 : perte=0.308 acc=0.973 | val perte=1.379 acc=0.520
+11:29:00 |   CNN [finetune] époque 11 : perte=0.225 acc=0.967 | val perte=1.398 acc=0.520
+11:29:02 |   CNN [finetune] époque 12 : perte=0.166 acc=0.980 | val perte=1.405 acc=0.540
+11:29:04 |   CNN [finetune] époque 13 : perte=0.135 acc=0.973 | val perte=1.365 acc=0.600
+11:29:06 |   CNN [finetune] époque 14 : perte=0.073 acc=1.000 | val perte=1.325 acc=0.620
+11:29:08 |   CNN [finetune] époque 15 : perte=0.082 acc=0.993 | val perte=1.307 acc=0.620
+11:33:37 | [robustesse] pli 2/5 : test=Quentin
+11:33:39 |   CNN [head] époque 1 : perte=2.850 acc=0.060 | val perte=2.752 acc=0.120
+11:33:41 |   CNN [head] époque 2 : perte=2.413 acc=0.173 | val perte=2.565 acc=0.080
+11:33:42 |   CNN [head] époque 3 : perte=2.349 acc=0.187 | val perte=2.487 acc=0.040
+11:33:43 |   CNN [head] époque 4 : perte=2.050 acc=0.307 | val perte=2.418 acc=0.100
+11:33:45 |   CNN [head] époque 5 : perte=1.948 acc=0.287 | val perte=2.268 acc=0.160
+11:33:47 |   CNN [finetune] époque 6 : perte=1.938 acc=0.327 | val perte=2.219 acc=0.280
+11:33:49 |   CNN [finetune] époque 7 : perte=1.271 acc=0.653 | val perte=1.885 acc=0.440
+11:33:51 |   CNN [finetune] époque 8 : perte=0.865 acc=0.833 | val perte=1.706 acc=0.480
+11:33:53 |   CNN [finetune] époque 9 : perte=0.587 acc=0.933 | val perte=1.457 acc=0.440
+11:33:55 |   CNN [finetune] époque 10 : perte=0.376 acc=0.947 | val perte=1.469 acc=0.440
+11:33:57 |   CNN [finetune] époque 11 : perte=0.247 acc=0.967 | val perte=1.412 acc=0.460
+11:33:59 |   CNN [finetune] époque 12 : perte=0.209 acc=0.960 | val perte=1.337 acc=0.500
+11:34:01 |   CNN [finetune] époque 13 : perte=0.115 acc=1.000 | val perte=1.286 acc=0.500
+11:34:03 |   CNN [finetune] époque 14 : perte=0.110 acc=0.993 | val perte=1.245 acc=0.500
+11:34:05 |   CNN [finetune] époque 15 : perte=0.075 acc=1.000 | val perte=1.234 acc=0.540
+11:37:39 | [robustesse] pli 3/5 : test=Remi
+11:37:42 |   CNN [head] époque 1 : perte=2.686 acc=0.087 | val perte=2.412 acc=0.120
+11:37:44 |   CNN [head] époque 2 : perte=2.457 acc=0.100 | val perte=2.320 acc=0.200
+11:37:45 |   CNN [head] époque 3 : perte=2.142 acc=0.253 | val perte=2.183 acc=0.180
+11:37:47 |   CNN [head] époque 4 : perte=1.961 acc=0.287 | val perte=2.129 acc=0.180
+11:37:48 |   CNN [head] époque 5 : perte=1.798 acc=0.427 | val perte=2.088 acc=0.220
+11:37:50 |   CNN [finetune] époque 6 : perte=1.996 acc=0.313 | val perte=1.743 acc=0.380
+11:37:52 |   CNN [finetune] époque 7 : perte=1.277 acc=0.693 | val perte=1.464 acc=0.580
+11:37:54 |   CNN [finetune] époque 8 : perte=0.854 acc=0.780 | val perte=1.180 acc=0.680
+11:37:56 |   CNN [finetune] époque 9 : perte=0.533 acc=0.907 | val perte=0.967 acc=0.740
+11:37:59 |   CNN [finetune] époque 10 : perte=0.343 acc=0.953 | val perte=0.913 acc=0.760
+11:38:01 |   CNN [finetune] époque 11 : perte=0.276 acc=0.960 | val perte=0.890 acc=0.740
+11:38:03 |   CNN [finetune] époque 12 : perte=0.224 acc=0.967 | val perte=0.841 acc=0.780
+11:38:05 |   CNN [finetune] époque 13 : perte=0.151 acc=0.987 | val perte=0.822 acc=0.780
+11:38:08 |   CNN [finetune] époque 14 : perte=0.094 acc=1.000 | val perte=0.770 acc=0.760
+11:38:11 |   CNN [finetune] époque 15 : perte=0.083 acc=0.993 | val perte=0.698 acc=0.800
+11:43:43 | [robustesse] pli 4/5 : test=Rodolphe
+11:43:47 |   CNN [head] époque 1 : perte=2.532 acc=0.093 | val perte=2.358 acc=0.120
+11:43:49 |   CNN [head] époque 2 : perte=2.332 acc=0.153 | val perte=2.197 acc=0.180
+11:43:50 |   CNN [head] époque 3 : perte=2.112 acc=0.207 | val perte=2.119 acc=0.180
+11:43:52 |   CNN [head] époque 4 : perte=1.915 acc=0.367 | val perte=2.094 acc=0.260
+11:43:53 |   CNN [head] époque 5 : perte=1.769 acc=0.407 | val perte=1.976 acc=0.280
+11:43:55 |   CNN [finetune] époque 6 : perte=1.767 acc=0.433 | val perte=1.829 acc=0.320
+11:43:58 |   CNN [finetune] époque 7 : perte=1.109 acc=0.740 | val perte=1.586 acc=0.400
+11:44:01 |   CNN [finetune] époque 8 : perte=0.726 acc=0.873 | val perte=1.448 acc=0.500
+11:44:06 |   CNN [finetune] époque 9 : perte=0.510 acc=0.927 | val perte=1.260 acc=0.580
+11:44:12 |   CNN [finetune] époque 10 : perte=0.350 acc=0.947 | val perte=1.184 acc=0.620
+11:44:17 |   CNN [finetune] époque 11 : perte=0.218 acc=0.980 | val perte=1.141 acc=0.580
+11:44:22 |   CNN [finetune] époque 12 : perte=0.147 acc=1.000 | val perte=1.107 acc=0.620
+11:44:25 |   CNN [finetune] époque 13 : perte=0.119 acc=0.993 | val perte=1.086 acc=0.660
+11:44:28 |   CNN [finetune] époque 14 : perte=0.069 acc=1.000 | val perte=1.051 acc=0.640
+11:44:33 |   CNN [finetune] époque 15 : perte=0.068 acc=1.000 | val perte=1.035 acc=0.660
+11:51:59 | [robustesse] pli 5/5 : test=Theo
+11:52:02 |   CNN [head] époque 1 : perte=2.716 acc=0.140 | val perte=2.649 acc=0.060
+11:52:03 |   CNN [head] époque 2 : perte=2.354 acc=0.140 | val perte=2.443 acc=0.060
+11:52:05 |   CNN [head] époque 3 : perte=2.107 acc=0.200 | val perte=2.393 acc=0.140
+11:52:07 |   CNN [head] époque 4 : perte=1.834 acc=0.413 | val perte=2.401 acc=0.140
+11:52:08 |   CNN [head] époque 5 : perte=1.662 acc=0.520 | val perte=2.356 acc=0.160
+11:52:11 |   CNN [finetune] époque 6 : perte=1.875 acc=0.340 | val perte=2.082 acc=0.340
+11:52:13 |   CNN [finetune] époque 7 : perte=1.123 acc=0.727 | val perte=1.835 acc=0.420
+11:52:15 |   CNN [finetune] époque 8 : perte=0.672 acc=0.907 | val perte=1.596 acc=0.420
+11:52:18 |   CNN [finetune] époque 9 : perte=0.454 acc=0.900 | val perte=1.421 acc=0.440
+11:52:20 |   CNN [finetune] époque 10 : perte=0.266 acc=0.987 | val perte=1.335 acc=0.520
+11:52:23 |   CNN [finetune] époque 11 : perte=0.217 acc=0.967 | val perte=1.227 acc=0.560
+11:52:25 |   CNN [finetune] époque 12 : perte=0.112 acc=0.993 | val perte=1.133 acc=0.580
+11:52:28 |   CNN [finetune] époque 13 : perte=0.098 acc=0.993 | val perte=1.097 acc=0.600
+11:52:30 |   CNN [finetune] époque 14 : perte=0.076 acc=0.993 | val perte=1.078 acc=0.600
+11:52:33 |   CNN [finetune] époque 15 : perte=0.039 acc=1.000 | val perte=1.113 acc=0.580
+11:55:19 |   original             MLP acc=0.780 (détection 0.97) | CNN acc=0.624
+11:55:19 |   luminosite_0.3       MLP acc=0.572 (détection 0.73) | CNN acc=0.504
+11:55:19 |   luminosite_0.6       MLP acc=0.740 (détection 0.94) | CNN acc=0.628
+11:55:19 |   luminosite_1.6       MLP acc=0.692 (détection 0.86) | CNN acc=0.480
+11:55:19 |   luminosite_2.2       MLP acc=0.316 (détection 0.44) | CNN acc=0.304
+11:55:19 |   faible_lumiere       MLP acc=0.080 (détection 0.10) | CNN acc=0.220
+11:55:19 |   contraste_0.4        MLP acc=0.656 (détection 0.84) | CNN acc=0.588
+11:55:19 |   bruit_gauss_25       MLP acc=0.004 (détection 0.01) | CNN acc=0.252
+11:55:19 |   flou_9               MLP acc=0.788 (détection 0.99) | CNN acc=0.640
+11:55:19 |   niveaux_de_gris      MLP acc=0.164 (détection 0.20) | CNN acc=0.256
+11:55:19 |   teinte_chaude        MLP acc=0.716 (détection 0.89) | CNN acc=0.584
+11:55:19 |   teinte_froide        MLP acc=0.636 (détection 0.82) | CNN acc=0.560
+11:55:19 |   rotation_teinte_90   MLP acc=0.068 (détection 0.10) | CNN acc=0.240
+11:56:38 | MediaPipe : 40.7 ms | MLP : 0.20 ms | pipeline MLP : 24.4 images/s
+11:56:38 | CNN resnet18           seul : 8.1 images/s | avec détection+recadrage : 11.4 images/s
+11:56:38 | CNN mobilenet_v3_small seul : 8.9 images/s | avec détection+recadrage : 12.2 images/s
+11:56:47 | 
 | Méthode | Accuracy | F1 macro | Accuracy par personne (moy. ± écart-type) | Entraînement total (s) |
 |---|---|---|---|---|
-| MediaPipe + MLP | 0.689 | 0.679 | 0.689 ± 0.191 | 1 |
-| CNN resnet18 affiné | 0.689 | 0.681 | 0.689 ± 0.166 | 12 |
+| MediaPipe + MLP | 0.780 | 0.797 | 0.780 ± 0.179 | 4 |
+| CNN resnet18 affiné | 0.624 | 0.614 | 0.624 ± 0.064 | 143 |
 
 Vitesse d'inférence (cpu) :
 
 | Pipeline | ms / image | images / s |
 |---|---|---|
-| MediaPipe + MLP | 31.8 | 31.5 |
-| MediaPipe + recadrage + resnet18 | 73.9 | 13.5 |
-| resnet18 seul (image entière) | 107.7 | 9.3 |
-| MediaPipe + recadrage + mobilenet_v3_small | 68.9 | 14.5 |
-| mobilenet_v3_small seul (image entière) | 97.9 | 10.2 |
+| MediaPipe + MLP | 40.9 | 24.4 |
+| MediaPipe + recadrage + resnet18 | 87.4 | 11.4 |
+| resnet18 seul (image entière) | 123.4 | 8.1 |
+| MediaPipe + recadrage + mobilenet_v3_small | 82.0 | 12.2 |
+| mobilenet_v3_small seul (image entière) | 111.8 | 8.9 |
+11:58:03 | 250 images, 5 personnes, 10 classes : ['A', 'D', 'F', 'G', 'I', 'L', 'S', 'T', 'V', 'X']
+11:58:03 | Points-clés rechargés depuis projet\output\cache\landmarks.npz
+11:58:03 | Entraînement final du MLP sur toutes les personnes (70 époques)
+11:58:04 | Modèle enregistré : projet\output\final_mlp.pt (1.0 s d'entraînement)
