@@ -13,6 +13,7 @@ Deux approches comparées sur le même protocole :
 python -m venv .venv && source .venv/bin/activate     # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+
 Le modèle `hand_landmarker.task` (MediaPipe) est téléchargé automatiquement dans `assets/` au premier
 lancement (connexion internet requise une fois). Sinon, téléchargez-le à la main et passez `--mp_model`.
 
@@ -116,19 +117,3 @@ projet/src/perturbations.py perturbations d'images (robustesse)
 projet/src/experiments.py   LOPO, ablation, robustesse, benchmark, modèle final
 projet/src/collect.py       collecte webcam            src/demo.py   démo temps réel
 ```
-
-## Choix à justifier dans le rapport
-
-- **Normalisation** : l'ablation montre l'apport de chaque étape (la rotation peut nuire aux lettres
-  dont l'orientation est discriminante).
-- **Augmentation** des points-clés : rotation, inclinaison 3D, échelle, translation, bruit (appliquée
-  au jeu d'entraînement uniquement, avant normalisation).
-- **AdamW** pour le MLP et le CNN (différent de SGD des tutoriels), `CrossEntropyLoss` sur logits.
-- **Transfer learning puis fine-tuning** (Tutoriel 5) : BN gelées pendant l'étape « tête seule ».
-- Aucune image perturbée n'est utilisée à l'entraînement : la robustesse mesure la généralisation.
-
-## Limites connues
-
-Le code n'a pas encore été exécuté de bout en bout : signalez toute erreur. Pensez à figer les versions
-exactes de `requirements.txt` avec `pip freeze` avant la remise, et à ne pas inclure les poids ni
-`assets/` dans l'archive.
